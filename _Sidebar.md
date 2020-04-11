@@ -1,2 +1,3 @@
-[[Index]]
+[[Home]]
+
 [[Stress Level]]
