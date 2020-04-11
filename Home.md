@@ -6,4 +6,5 @@ The object of CorVar is to be able to calculate the stress level of a subject pe
 
 ## Contents
 
+[[Source code structure]].
 Calculation of the [[Stress Level]].
